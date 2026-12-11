@@ -1,0 +1,22 @@
+# Steward charter: Lean Yukon Law
+
+## Approved scope
+
+Build the structure and reference-proof layers for Yukon Acts and regulations from the official Yukon Legislation source. Model English and French independently, with instrument, section, subdivision, part, and schedule structure. Section identity includes its part or schedule context because numbering restarts. Check position-based cross-references in Lean shards under `Gen/`. Publish fault lists for dangling references, duplicate section designations in the same part/schedule context, and named chapters absent from the index. Report English/French structural differences as their own fault class. No rules layer.
+
+## Source and publication gate
+
+Official source: Government of Yukon, Legislative Counsel Office / King's Printer, [Yukon Legislation](https://laws.yukon.ca/). The current copyright notice permits reproduction of Yukon enactments and consolidations without charge or permission if accuracy is diligently maintained and the result is not represented as an official version. Exact wording, date read, and source URL are recorded in `LICENSE-NOTE.md`. This repository is not an official version.
+
+## Completion criteria
+
+Completion requires official index and document crawling with raw-source cache, PDF extraction before Lean generation, explicit assumptions in `MODEL.md`, hand-authored golden cases by an author separate from the generator, a separate raw-source model audit, an independent verifier, and an independent judge. Lean is pinned to 4.23.0 / Lake 5.0.0, core only, with no Mathlib, `sorry`, or `native_decide`. Heavy builds and shards run sequentially.
+
+The run is complete only when every in-scope instrument and available language is represented, generated counts and fault lists are committed, all shards pass, golden corpus and model audit pass, verifier and judge verdicts are recorded, and CI is green on the pushed HEAD.
+
+## Run record
+
+- Claim: https://github.com/richardsondx/lean-canadian-law/issues/248
+- Public repository: https://github.com/richardsondx/lean-yukon-law
+- Source licence gate: passed; see `LICENSE-NOTE.md`.
+- Current state: build started; first SSH push pending working GitHub SSH identity.
