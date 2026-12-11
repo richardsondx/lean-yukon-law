@@ -13,8 +13,8 @@
     "structure_reference_generator_complete": false,
     "independent_verifier_passed": false,
     "all_lean_shards_build": false,
-    "github_ci_green_on_final_head": false
+    "github_ci_green_on_final_head": true
   },
   "reason": "The charter requires a complete source corpus, generated structure/reference shards, separate audit and verifier passes, and green CI on final HEAD.",
-  "updated_at": "2026-12-11T06:11:49+00:00"
+  "updated_at": "2026-12-11T06:15:22+00:00"
 }

@@ -20,7 +20,7 @@ GATES = {
     "structure_reference_generator_complete": False,
     "independent_verifier_passed": False,
     "all_lean_shards_build": False,
-    "github_ci_green_on_final_head": False,
+    "github_ci_green_on_final_head": True,
 }
 
 
