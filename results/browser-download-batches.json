@@ -1,0 +1,73 @@
+{
+  "format": "yukon-browser-download-batches-v1",
+  "repository": "https://github.com/richardsondx/lean-yukon-law",
+  "policy": "Official Yukon sources only. No Firecrawl. Do not count an item as cached unless its downloaded file is locally verified and its source URL, filename, class, and SHA-256 are recorded.",
+  "batches": [
+    {
+      "batch_id": "2026-12-11-title-A-visible-01",
+      "started_at": "2026-12-11 21:30:12 UTC",
+      "source_index": "https://laws.yukon.ca/cms/legislation-by-title.html",
+      "index_action": "Used the visible A button and the five first visible PDF links. Every URL below was read from an official index anchor.",
+      "retrieval_method": "Ordinary Chrome browser. No Firecrawl, no Cloudflare bypass.",
+      "new_verified_files": 0,
+      "resume_pointer": "Letter A, first visible current-PDF anchor; skip 2018-0009_2.pdf because its checksum already matches the cached source. The exact next visible link is 2003-021A_2.pdf.",
+      "items": [
+        {
+          "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2018/2018-0009/2018-0009_2.pdf",
+          "filename": "2018-0009_2.pdf",
+          "class": "act",
+          "status": "skipped_duplicate",
+          "local_cached_path": "src-data/raw/acts/2018-0009_2.pdf",
+          "bytes": 1787837,
+          "sha256": "036c4b5df3d7dad7d524006dbdcedf81df7ced83640a134b39ed7450310323f4",
+          "verification": "PDF 1.7; pdfinfo reports 136 pages; checksum matches existing cached copy",
+          "attempt_note": "Chrome Downloads contained same-content duplicate copies; no new corpus file added."
+        },
+        {
+          "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2003/2003-021A/2003-021A_2.pdf",
+          "filename": "2003-021A_2.pdf",
+          "class": "act",
+          "status": "not_saved",
+          "verification": null,
+          "attempt_note": "Official PDF opened in Chrome; visible viewer download-button click and Meta+S produced no file in Downloads."
+        },
+        {
+          "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0002/2002-0002_1.pdf",
+          "filename": "2002-0002_1.pdf",
+          "class": "act",
+          "status": "not_saved",
+          "verification": null,
+          "attempt_note": "Viewer download-button click produced no file in Downloads."
+        },
+        {
+          "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0003/2002-0003_1.pdf",
+          "filename": "2002-0003_1.pdf",
+          "class": "act",
+          "status": "not_saved",
+          "verification": null,
+          "attempt_note": "Viewer download-button click produced no file in Downloads."
+        },
+        {
+          "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0004/2002-0004_2.pdf",
+          "filename": "2002-0004_2.pdf",
+          "class": "act",
+          "status": "not_saved",
+          "verification": null,
+          "attempt_note": "Viewer download-button click produced no file in Downloads."
+        }
+      ],
+      "tool_errors": [
+        {
+          "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2018/2018-0009/2018-0009_2.pdf",
+          "tool": "locator.downloadMedia",
+          "error": "Timed out after 20000ms waiting for download on a visible official PDF anchor."
+        },
+        {
+          "tool": "locator.downloadMedia",
+          "error": "A 25-link call timed out after 180 seconds with no per-file results; no batch records were counted from that call."
+        }
+      ],
+      "conclusion": "No new PDF is verified from this batch. The browser page and PDF viewer are reachable, but the available browser download helpers do not reliably save the next visible file."
+    }
+  ]
+}
