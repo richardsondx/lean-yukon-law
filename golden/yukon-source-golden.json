@@ -1,0 +1,172 @@
+{
+  "format": "hand-authored-source-golden-v1",
+  "authoring_note": "Transcribed by a reader separate from the PDF/generation implementation, directly from the raw official Yukon PDFs and raw official Table of Public Statutes HTML. PDF page numbers below are one-based physical PDF pages; printed page numbers are recorded separately. No generated files or generator output were consulted.",
+  "sources": [
+    {
+      "id": "residential-tenancies-regulation",
+      "kind": "consolidated-regulation-pdf",
+      "title_en": "Residential Tenancies Regulation",
+      "title_fr": "Règlement sur la location résidentielle",
+      "url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/2015/2015-0193/2015-0193_3.pdf",
+      "retrieved": "2026-12-11",
+      "languages": ["en", "fr"],
+      "layout": "Two side-by-side language columns, confirmed visually on PDF pages 5 and 13."
+    },
+    {
+      "id": "wildlife-regulation",
+      "kind": "consolidated-regulation-pdf",
+      "title_en": "Wildlife Regulation",
+      "title_fr": "Règlement sur la faune",
+      "url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/2012/2012-0084/2012-0084_2.pdf",
+      "retrieved": "2026-12-11",
+      "languages": ["en", "fr"],
+      "printed_currency_date_seen": "March 31, 2022",
+      "layout": "Two side-by-side language columns; PDF pages 25 and 69 were rendered and visually read."
+    },
+    {
+      "id": "table-of-public-statutes-a",
+      "kind": "official-index-html",
+      "title": "Table of Public Statutes — alphabetical A index",
+      "url": "https://laws.yukon.ca/cms/table-of-public-statutes?format=html",
+      "retrieved": "2026-12-11",
+      "languages": ["en"]
+    }
+  ],
+  "cases": [
+    {
+      "id": "residential-body-section-and-subdivisions",
+      "source": "residential-tenancies-regulation",
+      "pdf_page": 5,
+      "printed_page": 1,
+      "context": {"kind": "body"},
+      "source_block": "section",
+      "expected": {
+        "section_label": "1",
+        "marginal_title_en": "Excluded accommodations",
+        "marginal_title_fr": "Logements exclus",
+        "subdivision_labels": ["(a)", "(b)", "(c)"],
+        "same_instrument_reference": [
+          {"from_section": "1", "target_section": "9", "type": "section"}
+        ]
+      },
+      "source_text_en": "(c) except to the extent necessary to give effect to section 9, to any occupancy in a hotel, motel, lodge, inn or tourist home until the occupancy has lasted for more than six months.",
+      "source_text_fr": "c) sous réserve de ce qui peut être nécessaire à l’application de l’article 9, à toute occupation dans un hôtel, un motel ou une auberge, jusqu’à ce que l’occupation se poursuive pendant plus de six mois.",
+      "note": "The reference to section 9 is inside section 1 of the body and resolves to the regulation’s body section 9. The visible French paragraph does not repeat the English words for lodge and tourist home; this golden is structural, not a meaning-equivalence verdict."
+    },
+    {
+      "id": "residential-schedule-part-and-numbering-restart",
+      "source": "residential-tenancies-regulation",
+      "pdf_page": 13,
+      "printed_page": 9,
+      "context": {"kind": "schedule", "label": "Schedule", "part": "1"},
+      "source_block": "schedule-part",
+      "expected": {
+        "schedule_title_en": "Minimum Rental Standards",
+        "schedule_title_fr": "Normes locatives minimales",
+        "part_heading_en": "GENERAL",
+        "part_heading_fr": "GÉNÉRAL",
+        "section_labels": ["1", "2", "3"],
+        "subdivisions_of_section_2": ["(1)", "(2)", "(3)", "(4)"],
+        "definitions_in_section_3_1": ["drinking water", "plumbing"],
+        "duplicate_label_with_other_context": {"label": "1", "other_context": {"kind": "body"}},
+        "reference_candidates": [
+          {"from_section": "3(3)", "literal_target": "the Act", "target_class": "other instrument"},
+          {"from_section": "3(3)", "literal_target": "this Schedule", "target_class": "same instrument schedule"}
+        ]
+      },
+      "source_text_en": "(3) For greater certainty, subject to subsection (2) a word or expression that is defined for the purposes of the Act has the same meaning in this Schedule.",
+      "source_text_fr": "(3) Il est entendu, sous réserve du paragraphe (2), qu’un mot ou une expression qui est défini pour l’application de la loi possède le même sens aux fins de l’application de la présente annexe.",
+      "note": "On PDF page 5, body section 1 is also present. These two section-1 designations are distinct because their contexts differ. The schedule contains Part 1, section 1 Purposes; section 2 Principles; and section 3 Interpretation."
+    },
+    {
+      "id": "residential-body-external-reference-candidates",
+      "source": "residential-tenancies-regulation",
+      "pdf_page": 5,
+      "printed_page": 1,
+      "context": {"kind": "body", "section": "2"},
+      "source_block": "section-subdivisions",
+      "expected": {
+        "section_label": "2",
+        "external_reference_candidates": [
+          {"literal_target": "subsection 66(1) of the Act"},
+          {"literal_target": "subsection 84(3) of the Act"},
+          {"literal_target": "subsection 107(4) of the Act"}
+        ]
+      },
+      "note": "These literal citations occur in section 2, subsections (1), (2), and (3), respectively. The gold records the source wording and external-target class without inferring a chapter number from the regulation PDF alone."
+    },
+    {
+      "id": "wildlife-inline-amendment-history-note",
+      "source": "wildlife-regulation",
+      "pdf_page": 25,
+      "printed_page": 17,
+      "context": {"kind": "body", "section": "26"},
+      "source_block": "historical-note-inline",
+      "expected": {
+        "historical_note_owner": "Wildlife Regulation",
+        "current_section_label": "26",
+        "prior_section_label": "27",
+        "amending_instrument_citation": "O.I.C. 2015/94",
+        "references_are_attributed_to": "the instrument the note is about"
+      },
+      "source_text_en": "[Section 27 renumbered as Section 26 by O.I.C. 2015/94]",
+      "source_text_fr": "[Article 27 renuméroté Article 26 par Décret 2015/94]",
+      "note": "The note is printed immediately after the body text of section 26. It is a historical amendment annotation in the Wildlife Regulation PDF, not a new section in O.I.C. 2015/94."
+    },
+    {
+      "id": "wildlife-schedule-table",
+      "source": "wildlife-regulation",
+      "pdf_page": 69,
+      "printed_page": 61,
+      "context": {"kind": "schedule", "label": "A", "part": "1"},
+      "source_block": "table",
+      "expected": {
+        "schedule_title_en": "PRESCRIBED WILDLIFE",
+        "schedule_title_fr": "ANIMAUX SAUVAGES",
+        "part_heading_en": "BIG GAME ANIMALS",
+        "part_heading_fr": "GROS GIBIER",
+        "column_headers_en": ["Common Name", "Scientific Name"],
+        "column_headers_fr": ["Nom commun", "Nom scientifique"],
+        "first_row_en": ["Muskox", "Ovibos moschatus"],
+        "first_row_fr": ["Boeuf musqué", "Ovibos moschatus"],
+        "instrument_reference_count_in_this_table": 0
+      },
+      "note": "This is a bilingual tabular schedule. Its cells are names and scientific names, not legal citations; keep this table separate from instrument cross-reference candidates."
+    },
+    {
+      "id": "official-public-statutes-table-reference",
+      "source": "table-of-public-statutes-a",
+      "source_location": "Access to Information and Protection of Privacy Act row; para. 2(1)(g) entry",
+      "source_block": "index-table-row",
+      "expected": {
+        "section_or_provision_cell": "para.2(1)(g)",
+        "citation_cell": "SY 2019, c.15, s.64",
+        "note_cell": "Proclaimed in force as of February 6, 2020",
+        "classification": "index-table citation, kept separate from instrument-body references"
+      },
+      "source_text": "para.2(1)(g) | SY 2019, c.15, s.64 (Proclaimed in force as of February 6, 2020)",
+      "note": "The row is in the official Table of Public Statutes HTML. Its citation is table metadata; it is not a reference found in the consolidated instrument text."
+    }
+  ],
+  "block_class_coverage": {
+    "covered_in_source_goldens": [
+      "sections and subdivisions",
+      "part and schedule context",
+      "same-label numbering restart across body and schedule",
+      "bilingual English/French columns",
+      "a table with non-reference cells",
+      "a separate table-index citation class",
+      "inline amendment-history note"
+    ],
+    "not_observed_in_these_raw_sources": [
+      {
+        "class": "related-provisions block",
+        "disposition": "No such heading/block occurs in the two cited consolidated regulation PDFs. Do not infer one; the corpus-wide source audit must determine whether any Yukon instrument contains this class."
+      },
+      {
+        "class": "amendments-not-in-force block",
+        "disposition": "No such block occurs in the two cited consolidated regulation PDFs. These samples are in-force consolidations. The corpus-wide source audit must determine whether the separate official not-in-force indexes expose any corresponding instrument block."
+      }
+    ]
+  }
+}

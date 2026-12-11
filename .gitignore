@@ -1,0 +1,5 @@
+.lake/
+src-data/raw/
+src-data/extracted/
+src-data/cache/
+__pycache__/

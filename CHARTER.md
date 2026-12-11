@@ -19,4 +19,6 @@ The run is complete only when every in-scope instrument and available language i
 - Claim: https://github.com/richardsondx/lean-canadian-law/issues/248
 - Public repository: https://github.com/richardsondx/lean-yukon-law
 - Source licence gate: passed; see `LICENSE-NOTE.md`.
-- Current state: build started; first SSH push pending working GitHub SSH identity.
+- Initial public scaffold is on `main`; the user directed the run to use the connected GitHub integration after SSH authentication failed.
+- Initial CI failed because `lake-manifest.json` was missing; the manifest was added and the second GitHub Actions run passed.
+- PDF extraction is implemented and being reviewed against raw bilingual PDFs. Full source inventory, the corpus-wide block-class audit, and the Lean corpus remain pending.
