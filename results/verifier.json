@@ -7,7 +7,18 @@
   "generated_lean_records_checked": 0,
   "limitations": [
     "This verifier does not certify source-corpus completeness or PDF interpretation.",
-    "No generated instrument structure or Lean reference shards are present."
+    "No generated instrument structure or Lean reference shards are present.",
+    "The official title index exposes 2,647 unique current consolidated PDF URLs through its visible A–Z browser controls (497 Acts, 2,150 regulations); none from this census have been cached or generated."
   ],
-  "updated_at": "2026-12-11T06:11:49+00:00"
+  "updated_at": "2026-12-11T21:17:52Z",
+  "source_link_census": {
+    "source": "https://laws.yukon.ca/cms/legislation-by-title.html",
+    "retrieved": "2026-12-11",
+    "retrieval_method": "ordinary Chrome browser navigation through visible A–Z controls; no Firecrawl",
+    "unique_current_consolidated_pdf_urls": 2647,
+    "principal_act_pdf_urls": 497,
+    "subordinate_regulation_pdf_urls": 2150,
+    "raw_index_pages_cached_for_all_letters": false,
+    "pdfs_cached_from_census": false
+  }
 }
