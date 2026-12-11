@@ -2,15 +2,25 @@
   "slug": "lean-yukon-law",
   "repo": "https://github.com/richardsondx/lean-yukon-law",
   "claim_issue": "https://github.com/richardsondx/lean-canadian-law/issues/248",
-  "build_state": "partial-core-library-only",
+  "build_state": "partial-core-library-only; public browser census found 2,647 current consolidated PDF URLs, none cached",
   "lean_version": "4.23.0",
   "lake_version": "5.0.0",
   "counts_pointer": "results/counts.json",
   "counts_scope": "generated PDF extraction line counts for cached samples only; not law section counts or corpus coverage",
   "shard_count": 0,
   "build_result": "PASS: lake build LeanYukonLaw; no generated instrument shards exist",
-  "verifier_verdict": "INCOMPLETE: cached-source integrity and golden shape checked; no generated law records or shards to verify",
-  "judge_verdict": "INCOMPLETE",
+  "verifier_verdict": "INCOMPLETE: five source artifacts and seven golden record shapes checked; 2,647 current consolidated PDF URLs remain uncached; no generated law records or shards to verify",
+  "judge_verdict": "INCOMPLETE: source inventory and cache, full extraction, generated records, audits, verifier, and proof shards remain incomplete",
   "github_ci_green_on_final_head": true,
-  "updated_at": "2026-12-11T06:15:22+00:00"
+  "updated_at": "2026-12-11T21:17:52Z",
+  "source_link_census": {
+    "source": "https://laws.yukon.ca/cms/legislation-by-title.html",
+    "retrieved": "2026-12-11",
+    "retrieval_method": "ordinary Chrome browser navigation through visible A–Z controls; no Firecrawl",
+    "unique_current_consolidated_pdf_urls": 2647,
+    "principal_act_pdf_urls": 497,
+    "subordinate_regulation_pdf_urls": 2150,
+    "raw_index_pages_cached_for_all_letters": false,
+    "pdfs_cached_from_census": false
+  }
 }
