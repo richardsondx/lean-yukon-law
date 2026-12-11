@@ -1,7 +1,7 @@
 {
   "format": "yukon-source-cache-v1",
   "inventory_complete": false,
-  "scope": "development sample only; not a Yukon corpus inventory",
+  "scope": "development samples plus incomplete browser-observed title-index link census; not a complete Yukon corpus inventory",
   "files": [
     {
       "id": "access-to-information-act",
@@ -67,5 +67,16 @@
     "all consolidated Act PDFs",
     "all consolidated regulation PDFs",
     "new regulations posted after consolidation date"
-  ]
+  ],
+  "official_title_index_census": {
+    "source": "https://laws.yukon.ca/cms/legislation-by-title.html",
+    "retrieved": "2026-12-11",
+    "retrieval_method": "ordinary Chrome browser navigation through visible A–Z controls; no Firecrawl",
+    "unique_current_consolidated_pdf_urls": 2647,
+    "principal_act_pdf_urls": 497,
+    "subordinate_regulation_pdf_urls": 2150,
+    "raw_index_pages_cached_for_all_letters": false,
+    "pdfs_cached_from_census": false,
+    "raw_pages_cached_for_all_letters": false
+  }
 }
