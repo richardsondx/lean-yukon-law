@@ -1,0 +1,16 @@
+{
+  "slug": "lean-yukon-law",
+  "repo": "https://github.com/richardsondx/lean-yukon-law",
+  "claim_issue": "https://github.com/richardsondx/lean-canadian-law/issues/248",
+  "build_state": "partial-core-library-only",
+  "lean_version": "4.23.0",
+  "lake_version": "5.0.0",
+  "counts_pointer": "results/counts.json",
+  "counts_scope": "generated PDF extraction line counts for cached samples only; not law section counts or corpus coverage",
+  "shard_count": 0,
+  "build_result": "PASS: lake build LeanYukonLaw; no generated instrument shards exist",
+  "verifier_verdict": "INCOMPLETE: cached-source integrity and golden shape checked; no generated law records or shards to verify",
+  "judge_verdict": "INCOMPLETE",
+  "github_ci_green_on_final_head": false,
+  "updated_at": "2026-12-11T06:11:51+00:00"
+}

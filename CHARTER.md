@@ -21,4 +21,5 @@ The run is complete only when every in-scope instrument and available language i
 - Source licence gate: passed; see `LICENSE-NOTE.md`.
 - Initial public scaffold is on `main`; the user directed the run to use the connected GitHub integration after SSH authentication failed.
 - Initial CI failed because `lake-manifest.json` was missing; the manifest was added and the second GitHub Actions run passed.
-- PDF extraction is implemented and being reviewed against raw bilingual PDFs. Full source inventory, the corpus-wide block-class audit, and the Lean corpus remain pending.
+- Four cached sample PDFs now have position-preserving extraction JSON. The raw-source review found that a fixed midpoint misclassified part of a French title; a per-page whitespace boundary now fixes that reviewed page, but has not been validated corpus-wide. The golden cases cover a bilingual instrument, body/schedule numbering restart, an inline historical note, a table, and Yukon shaded not-in-force text; related-provisions and a separately headed amendments-not-in-force block remain unobserved.
+- `lake build LeanYukonLaw` passes for the core library. There are zero generated corpus shards. The source cache and inventory are samples only; verifier and judge verdicts are INCOMPLETE. See `results/status.json`, `results/verifier.json`, and `results/judge.json`.

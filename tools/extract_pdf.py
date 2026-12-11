@@ -89,12 +89,29 @@ def poppler_lines(pdf: Path) -> list[dict[str, Any]]:
 
     result: list[dict[str, Any]] = []
     for page_no, page in enumerate(parser.pages, start=1):
-        midpoint = page["width"] / 2
+        # The two language columns are not always symmetric about the page
+        # midpoint (e.g. a French title can begin left of centre). Find the
+        # largest whitespace gap near the centre of all word centres.
+        centres = sorted(
+            (word["xMin"] + word["xMax"]) / 2
+            for line in page["lines"]
+            for word in line["words"]
+        )
+        candidates = [
+            (right - left, (left + right) / 2)
+            for left, right in zip(centres, centres[1:])
+            if page["width"] * 0.35 <= (left + right) / 2 <= page["width"] * 0.65
+        ]
+        if candidates:
+            _, midpoint = max(candidates)
+        else:
+            midpoint = page["width"] / 2
         for line_no, line in enumerate(page["lines"], start=1):
             columns: dict[str, list[dict[str, Any]]] = {"en": [], "fr": []}
             for word in line["words"]:
                 center = (word["xMin"] + word["xMax"]) / 2
                 columns["en" if center < midpoint else "fr"].append(word)
+            split_across_columns = bool(columns["en"] and columns["fr"])
             for language, words in columns.items():
                 if not words:
                     continue
@@ -106,11 +123,13 @@ def poppler_lines(pdf: Path) -> list[dict[str, Any]]:
                         "language": language,
                         "page_width": page["width"],
                         "page_height": page["height"],
+                        "column_boundary": midpoint,
                         "xMin": min(word["xMin"] for word in words),
                         "yMin": line["yMin"],
                         "xMax": max(word["xMax"] for word in words),
                         "yMax": line["yMax"],
                         "text": text,
+                        "split_source_line": split_across_columns,
                     }
                 )
     result.sort(key=lambda item: (item["page"], item["yMin"], item["xMin"], item["source_line"]))
@@ -125,12 +144,16 @@ def extract(pdf: Path) -> dict[str, Any]:
     return {
         "source_file": pdf.name,
         "extractor": "pdftotext -bbox-layout",
-        "column_rule": "word centre left of page midpoint is English; right is French",
+        "column_rule": "per-page largest whitespace gap near centre; words left are English and right French",
         "page_count": max((line["page"] for line in lines), default=0),
         "language_line_counts": {lang: len(items) for lang, items in outputs.items()},
+        "paired_source_line_count": sum(
+            1 for line in lines if line["split_source_line"]
+        ),
         "languages": outputs,
         "warnings": [
             "OCR is not run. A language with no extracted text remains an explicit source gap.",
+            "A source line with words in both language columns is marked as paired; column boundaries are inferred per page and still require visual audit.",
             "Words are grouped by column and lines sorted by page coordinates; legal structure is inferred later.",
         ],
     }

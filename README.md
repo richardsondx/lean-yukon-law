@@ -8,19 +8,19 @@ The project is intended to formalize Yukon Acts and regulations in English and F
 
 ## Build status
 
-The public repository, licence note, Lean CI, and PDF line extractor are in place. The extractor was exercised on a bilingual Act PDF and checked against a rendered page. Instrument crawling, structural generation, cross-reference proofs, the hand-authored golden corpus, and independent model audit are still in progress. No corpus totals are published until the golden corpus and model audit pass.
+The public repository, licence note, Lean CI, core structural/reference types, and PDF line extractor are in place. The extractor retains page coordinates and estimates each page's language boundary from its central whitespace gap. A rendered-page audit found a title misclassified by a fixed midpoint; the adaptive boundary fixes that sample, but still needs corpus-wide validation. Full instrument crawling, structure/reference generation, proof shards, golden-corpus completion, and independent model audit remain in progress. No law-coverage totals are published until the golden corpus and model audit pass.
 
-The full inventory has not yet been reconciled. The current run has not determined whether any Act or regulation is available in only one language; the final coverage report will list every such case plainly.
+The full inventory has not yet been reconciled. The current run has not determined whether any Act or regulation is available in only one language; the final coverage report will list every such case plainly. The four extracted PDFs are samples only and do not represent corpus coverage.
 
 ## How the check will work
 
 1. Cache the official index pages and linked PDFs, with source URL, retrieval date, consolidation date, and SHA-256 digest.
-2. Extract the bilingual page layout before inferring structure. The PDF extractor keeps page order and coordinates and splits the English and French columns.
+2. Extract the bilingual page layout before inferring structure. The PDF extractor keeps page order and coordinates, provisionally estimates the column boundary per page, and flags paired rows for visual audit.
 3. Generate a structural record for each instrument and language. Section identity includes its part or schedule context, because numbering restarts.
 4. Generate position-based reference checks and prove their exact fault lists in per-instrument Lean shards under `Gen/`.
 5. Publish duplicate designations, named chapters absent from the instrument index, dangling references, table-reference findings, and English/French structural differences as separate result classes.
 
-See [MODEL.md](MODEL.md) for every declared assumption, [CHARTER.md](CHARTER.md) for completion criteria, [LICENSE-NOTE.md](LICENSE-NOTE.md) for current reproduction terms, and [REPRODUCE.md](REPRODUCE.md) for the current build steps.
+See [MODEL.md](MODEL.md) for declared assumptions, [CHARTER.md](CHARTER.md) for completion criteria, [LICENSE-NOTE.md](LICENSE-NOTE.md) for current reproduction terms, and [REPRODUCE.md](REPRODUCE.md) for current build steps. The independent source audit is recorded in [tools/model_audit.md](tools/model_audit.md).
 
 ## Sources and dates
 
@@ -30,4 +30,4 @@ The site identifies its online consolidations as unofficial and notes they may c
 
 ## Limits
 
-The inventory and generated counts are not ready. PDF line extraction is not proof of completeness: hidden text, scanning, layout artifacts, and source-specific headings must pass the independent model audit. No typed rules layer is in scope.
+The inventory and generated law counts are not ready. The current verifier and judge verdicts are incomplete. PDF line extraction is not proof of completeness: hidden text, scanning, column-boundary errors, layout artifacts, and source-specific headings must pass the independent model audit. No typed rules layer is in scope.

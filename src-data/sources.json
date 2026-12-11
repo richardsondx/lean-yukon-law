@@ -1,0 +1,71 @@
+{
+  "format": "yukon-source-cache-v1",
+  "inventory_complete": false,
+  "scope": "development sample only; not a Yukon corpus inventory",
+  "files": [
+    {
+      "id": "access-to-information-act",
+      "kind": "consolidated-act-pdf",
+      "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2018/2018-0009/2018-0009_2.pdf",
+      "local_path": "src-data/raw/acts/2018-0009_2.pdf",
+      "retrieved": "2026-12-11",
+      "bytes": 1787837,
+      "sha256": "036c4b5df3d7dad7d524006dbdcedf81df7ced83640a134b39ed7450310323f4",
+      "cached": true,
+      "currency_date": null
+    },
+    {
+      "id": "residential-tenancies-regulation",
+      "kind": "consolidated-regulation-pdf",
+      "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/2015/2015-0193/2015-0193_3.pdf",
+      "local_path": "src-data/raw/golden/ResidentialTenanciesRegulation-2015-0193_3.pdf",
+      "retrieved": "2026-12-11",
+      "bytes": 904622,
+      "sha256": "4e3095015ec81b72e55eb8789ee7be7169624d9c0fa3b801830d6f31aba06def",
+      "cached": true,
+      "currency_date": null
+    },
+    {
+      "id": "wildlife-regulation",
+      "kind": "consolidated-regulation-pdf",
+      "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/2012/2012-0084/2012-0084_2.pdf",
+      "local_path": "src-data/raw/golden/WildlifeRegulation-2012-0084_2.pdf",
+      "retrieved": "2026-12-11",
+      "bytes": 3526078,
+      "sha256": "f835f1965cadea1306899609b1c7eccc07c667968ac5a9ddc357b6680bd773de",
+      "cached": true,
+      "currency_date": null
+    },
+    {
+      "id": "traffic-safety-act",
+      "kind": "consolidated-act-pdf",
+      "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2024/2024-0010/2024-0010_1.pdf",
+      "local_path": "src-data/raw/golden/TrafficSafetyAct-2024-0010_1.pdf",
+      "retrieved": "2026-12-11",
+      "bytes": 3926782,
+      "sha256": "ae95c1bcf61050a006deff7f70e5e362e3f0b9c18ea633250666b59d01f721c8",
+      "cached": true,
+      "currency_date": null
+    },
+    {
+      "id": "table-of-public-statutes-a",
+      "kind": "official-index-html",
+      "source_url": "https://laws.yukon.ca/cms/table-of-public-statutes?format=html",
+      "local_path": "src-data/index/public-statutes-alpha.html",
+      "retrieved": "2026-12-11",
+      "bytes": 95597,
+      "sha256": "6e08b68e2caf8df6aabc3414f1420bfd02c7e3b3f04c69b5c2a1f1eaafbc0ac0",
+      "cached": true,
+      "currency_date": null
+    }
+  ],
+  "missing_source_classes": [
+    "remaining alphabetical Act index pages",
+    "remaining alphabetical regulation index pages",
+    "complete table of public statutes",
+    "acts-by-year pages",
+    "all consolidated Act PDFs",
+    "all consolidated regulation PDFs",
+    "new regulations posted after consolidation date"
+  ]
+}

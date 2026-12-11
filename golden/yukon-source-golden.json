@@ -1,6 +1,6 @@
 {
   "format": "hand-authored-source-golden-v1",
-  "authoring_note": "Transcribed by a reader separate from the PDF/generation implementation, directly from the raw official Yukon PDFs and raw official Table of Public Statutes HTML. PDF page numbers below are one-based physical PDF pages; printed page numbers are recorded separately. No generated files or generator output were consulted.",
+  "authoring_note": "Transcribed by a reader separate from the PDF/generation implementation, directly from the raw official Yukon PDFs and raw official Table of Public Statutes HTML. PDF page numbers below are one-based physical PDF pages; printed page numbers are recorded separately. No generated files or generator output were consulted. Additional current Yukon Act review: the official Traffic Safety Act PDF was downloaded from laws.yukon.ca and PDF page 26 was rendered and visually inspected for shaded text not yet in force.",
   "sources": [
     {
       "id": "residential-tenancies-regulation",
@@ -9,7 +9,10 @@
       "title_fr": "Règlement sur la location résidentielle",
       "url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/2015/2015-0193/2015-0193_3.pdf",
       "retrieved": "2026-12-11",
-      "languages": ["en", "fr"],
+      "languages": [
+        "en",
+        "fr"
+      ],
       "layout": "Two side-by-side language columns, confirmed visually on PDF pages 5 and 13."
     },
     {
@@ -19,7 +22,10 @@
       "title_fr": "Règlement sur la faune",
       "url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/2012/2012-0084/2012-0084_2.pdf",
       "retrieved": "2026-12-11",
-      "languages": ["en", "fr"],
+      "languages": [
+        "en",
+        "fr"
+      ],
       "printed_currency_date_seen": "March 31, 2022",
       "layout": "Two side-by-side language columns; PDF pages 25 and 69 were rendered and visually read."
     },
@@ -29,7 +35,23 @@
       "title": "Table of Public Statutes — alphabetical A index",
       "url": "https://laws.yukon.ca/cms/table-of-public-statutes?format=html",
       "retrieved": "2026-12-11",
-      "languages": ["en"]
+      "languages": [
+        "en"
+      ]
+    },
+    {
+      "id": "traffic-safety-act",
+      "kind": "unofficial-consolidated-act-pdf",
+      "title_en": "Traffic Safety Act",
+      "title_fr": "Loi sur la sécurité routière",
+      "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2024/2024-0010/2024-0010_1.pdf",
+      "retrieved": "2026-12-11",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "printed_currency_date_seen": null,
+      "layout": "Two-column bilingual English/French page; section 6 text is visibly shaded on PDF page 26."
     }
   ],
   "cases": [
@@ -38,15 +60,25 @@
       "source": "residential-tenancies-regulation",
       "pdf_page": 5,
       "printed_page": 1,
-      "context": {"kind": "body"},
+      "context": {
+        "kind": "body"
+      },
       "source_block": "section",
       "expected": {
         "section_label": "1",
         "marginal_title_en": "Excluded accommodations",
         "marginal_title_fr": "Logements exclus",
-        "subdivision_labels": ["(a)", "(b)", "(c)"],
+        "subdivision_labels": [
+          "(a)",
+          "(b)",
+          "(c)"
+        ],
         "same_instrument_reference": [
-          {"from_section": "1", "target_section": "9", "type": "section"}
+          {
+            "from_section": "1",
+            "target_section": "9",
+            "type": "section"
+          }
         ]
       },
       "source_text_en": "(c) except to the extent necessary to give effect to section 9, to any occupancy in a hotel, motel, lodge, inn or tourist home until the occupancy has lasted for more than six months.",
@@ -58,20 +90,49 @@
       "source": "residential-tenancies-regulation",
       "pdf_page": 13,
       "printed_page": 9,
-      "context": {"kind": "schedule", "label": "Schedule", "part": "1"},
+      "context": {
+        "kind": "schedule",
+        "label": "Schedule",
+        "part": "1"
+      },
       "source_block": "schedule-part",
       "expected": {
         "schedule_title_en": "Minimum Rental Standards",
         "schedule_title_fr": "Normes locatives minimales",
         "part_heading_en": "GENERAL",
         "part_heading_fr": "GÉNÉRAL",
-        "section_labels": ["1", "2", "3"],
-        "subdivisions_of_section_2": ["(1)", "(2)", "(3)", "(4)"],
-        "definitions_in_section_3_1": ["drinking water", "plumbing"],
-        "duplicate_label_with_other_context": {"label": "1", "other_context": {"kind": "body"}},
+        "section_labels": [
+          "1",
+          "2",
+          "3"
+        ],
+        "subdivisions_of_section_2": [
+          "(1)",
+          "(2)",
+          "(3)",
+          "(4)"
+        ],
+        "definitions_in_section_3_1": [
+          "drinking water",
+          "plumbing"
+        ],
+        "duplicate_label_with_other_context": {
+          "label": "1",
+          "other_context": {
+            "kind": "body"
+          }
+        },
         "reference_candidates": [
-          {"from_section": "3(3)", "literal_target": "the Act", "target_class": "other instrument"},
-          {"from_section": "3(3)", "literal_target": "this Schedule", "target_class": "same instrument schedule"}
+          {
+            "from_section": "3(3)",
+            "literal_target": "the Act",
+            "target_class": "other instrument"
+          },
+          {
+            "from_section": "3(3)",
+            "literal_target": "this Schedule",
+            "target_class": "same instrument schedule"
+          }
         ]
       },
       "source_text_en": "(3) For greater certainty, subject to subsection (2) a word or expression that is defined for the purposes of the Act has the same meaning in this Schedule.",
@@ -83,14 +144,23 @@
       "source": "residential-tenancies-regulation",
       "pdf_page": 5,
       "printed_page": 1,
-      "context": {"kind": "body", "section": "2"},
+      "context": {
+        "kind": "body",
+        "section": "2"
+      },
       "source_block": "section-subdivisions",
       "expected": {
         "section_label": "2",
         "external_reference_candidates": [
-          {"literal_target": "subsection 66(1) of the Act"},
-          {"literal_target": "subsection 84(3) of the Act"},
-          {"literal_target": "subsection 107(4) of the Act"}
+          {
+            "literal_target": "subsection 66(1) of the Act"
+          },
+          {
+            "literal_target": "subsection 84(3) of the Act"
+          },
+          {
+            "literal_target": "subsection 107(4) of the Act"
+          }
         ]
       },
       "note": "These literal citations occur in section 2, subsections (1), (2), and (3), respectively. The gold records the source wording and external-target class without inferring a chapter number from the regulation PDF alone."
@@ -100,7 +170,10 @@
       "source": "wildlife-regulation",
       "pdf_page": 25,
       "printed_page": 17,
-      "context": {"kind": "body", "section": "26"},
+      "context": {
+        "kind": "body",
+        "section": "26"
+      },
       "source_block": "historical-note-inline",
       "expected": {
         "historical_note_owner": "Wildlife Regulation",
@@ -118,17 +191,33 @@
       "source": "wildlife-regulation",
       "pdf_page": 69,
       "printed_page": 61,
-      "context": {"kind": "schedule", "label": "A", "part": "1"},
+      "context": {
+        "kind": "schedule",
+        "label": "A",
+        "part": "1"
+      },
       "source_block": "table",
       "expected": {
         "schedule_title_en": "PRESCRIBED WILDLIFE",
         "schedule_title_fr": "ANIMAUX SAUVAGES",
         "part_heading_en": "BIG GAME ANIMALS",
         "part_heading_fr": "GROS GIBIER",
-        "column_headers_en": ["Common Name", "Scientific Name"],
-        "column_headers_fr": ["Nom commun", "Nom scientifique"],
-        "first_row_en": ["Muskox", "Ovibos moschatus"],
-        "first_row_fr": ["Boeuf musqué", "Ovibos moschatus"],
+        "column_headers_en": [
+          "Common Name",
+          "Scientific Name"
+        ],
+        "column_headers_fr": [
+          "Nom commun",
+          "Nom scientifique"
+        ],
+        "first_row_en": [
+          "Muskox",
+          "Ovibos moschatus"
+        ],
+        "first_row_fr": [
+          "Boeuf musqué",
+          "Ovibos moschatus"
+        ],
         "instrument_reference_count_in_this_table": 0
       },
       "note": "This is a bilingual tabular schedule. Its cells are names and scientific names, not legal citations; keep this table separate from instrument cross-reference candidates."
@@ -146,6 +235,29 @@
       },
       "source_text": "para.2(1)(g) | SY 2019, c.15, s.64 (Proclaimed in force as of February 6, 2020)",
       "note": "The row is in the official Table of Public Statutes HTML. Its citation is table metadata; it is not a reference found in the consolidated instrument text."
+    },
+    {
+      "id": "traffic-safety-shaded-text-not-yet-in-force",
+      "source": "traffic-safety-act",
+      "pdf_page": 26,
+      "printed_page": 26,
+      "context": {
+        "kind": "body",
+        "part": "2",
+        "section": "6",
+        "subdivision": "(g)"
+      },
+      "source_block": "amendments-not-in-force-equivalent",
+      "expected": {
+        "english_legend": "SHADED TEXT NOT YET IN FORCE",
+        "french_legend": "TEXTE OMBRÉ PAS EN VIGUEUR",
+        "shaded_subdivision_label": "(g)",
+        "paired_french_label": "g)",
+        "legal_distinction": "not-yet-in-force text is identified by shaded body text and a repeated page legend; no separate amendments-not-in-force appendix heading was observed"
+      },
+      "source_text_en": "(g) drive a motor vehicle on a highway if the person’s driver’s licence is not in that person’s possession;",
+      "source_text_fr": "g) conduire un véhicule automobile sur une route si son permis de conduire n’est pas en sa possession;",
+      "note": "Visually confirmed on the rendered official PDF page 26: both English and French paragraphs (g) are shaded, and the footer legend appears in both languages. This is Yukon’s observed equivalent for non-in-force amendment text, not a block headed “Amendments Not In Force”."
     }
   ],
   "block_class_coverage": {
@@ -156,16 +268,17 @@
       "bilingual English/French columns",
       "a table with non-reference cells",
       "a separate table-index citation class",
-      "inline amendment-history note"
+      "inline amendment-history note",
+      "shaded not-yet-in-force Act text (Yukon format; not a separate appendix)"
     ],
     "not_observed_in_these_raw_sources": [
       {
         "class": "related-provisions block",
-        "disposition": "No such heading/block occurs in the two cited consolidated regulation PDFs. Do not infer one; the corpus-wide source audit must determine whether any Yukon instrument contains this class."
+        "disposition": "No Related Provisions / Dispositions connexes block was observed in the sampled official Yukon residential-tenancy and wildlife consolidated regulations or the official Traffic Safety Act consolidation. The official site’s acts-from-2003 index has distinct Current Legislation and Not in Force Legislation listings (https://laws.yukon.ca/cms/acts-from-2003-onwards.html), but this index is not a related-provisions section. No gold is invented; corpus-wide absence is not established."
       },
       {
-        "class": "amendments-not-in-force block",
-        "disposition": "No such block occurs in the two cited consolidated regulation PDFs. These samples are in-force consolidations. The corpus-wide source audit must determine whether the separate official not-in-force indexes expose any corresponding instrument block."
+        "class": "appendix headed Amendments Not In Force",
+        "disposition": "No separate appendix with that heading was observed in the sampled PDFs. The official Traffic Safety Act consolidation instead identifies shaded operative text as “SHADED TEXT NOT YET IN FORCE” / “TEXTE OMBRÉ PAS EN VIGUEUR” (PDF page 26), which is goldened above as a functional equivalent. Yukon’s official index organizes current and not-in-force legislation separately; that index is not itself an amendment appendix."
       }
     ]
   }

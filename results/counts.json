@@ -1,0 +1,52 @@
+{
+  "scope": "generated PDF extraction line counts for cached samples only; not law section counts or corpus coverage",
+  "sample_pdf_count": 4,
+  "extractions": [
+    {
+      "file": "src-data/extracted/2018-0009.json",
+      "source_pdf": "2018-0009_2.pdf",
+      "page_count": 136,
+      "language_line_counts": {
+        "en": 7628,
+        "fr": 7861
+      },
+      "paired_source_line_count": 24
+    },
+    {
+      "file": "src-data/extracted/residential-tenancies-regulation.json",
+      "source_pdf": "ResidentialTenanciesRegulation-2015-0193_3.pdf",
+      "page_count": 20,
+      "language_line_counts": {
+        "en": 949,
+        "fr": 959
+      },
+      "paired_source_line_count": 2
+    },
+    {
+      "file": "src-data/extracted/traffic-safety-act.json",
+      "source_pdf": "TrafficSafetyAct-2024-0010_1.pdf",
+      "page_count": 196,
+      "language_line_counts": {
+        "en": 11378,
+        "fr": 11558
+      },
+      "paired_source_line_count": 4
+    },
+    {
+      "file": "src-data/extracted/wildlife-regulation.json",
+      "source_pdf": "WildlifeRegulation-2012-0084_2.pdf",
+      "page_count": 95,
+      "language_line_counts": {
+        "en": 4915,
+        "fr": 4930
+      },
+      "paired_source_line_count": 82
+    }
+  ],
+  "line_totals_by_language": {
+    "en": 24870,
+    "fr": 25308
+  },
+  "corpus_instrument_counts": null,
+  "corpus_section_counts_by_language": null
+}

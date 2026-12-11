@@ -11,7 +11,7 @@ This register records assumptions made by the source extractor and the planned s
 
 ## PDF extraction assumptions
 
-- P1. `pdftotext -bbox-layout` supplies page dimensions and word bounding boxes. The extractor splits each word at the horizontal midpoint of its page: left is English and right is French. This is validated on the sample, not presumed correct for every layout.
+- P1. `pdftotext -bbox-layout` supplies page dimensions and word bounding boxes. The extractor estimates a per-page language boundary from the largest whitespace gap near the page centre, then assigns words to English on the left and French on the right. A rendered cover page disproved a fixed midpoint (the French title begins left of centre); the adaptive boundary fixes that observed case. It remains provisional until validated across the full source corpus.
 - P2. Words are joined within their source line and language column; lines are sorted by page, vertical coordinate, horizontal coordinate, and original line order. Page number and bounding coordinates remain in the cache so extraction can be inspected against a rendered page.
 - P3. The extractor does not run OCR. If either column has no text, or if scanned pages have no text layer, that is a visible source gap and is not counted as an empty instrument.
 - P4. The extractor does not infer legal structure. Cover pages, tables of contents, headers, footers, tables, historical text, and notes remain in the line cache until the structural pass classifies them.

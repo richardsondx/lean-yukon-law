@@ -1,0 +1,13 @@
+{
+  "verdict": "INCOMPLETE",
+  "cached_source_digests_verified": 5,
+  "golden_records_shape_checked": 7,
+  "missing_sources": [],
+  "inventory_complete": false,
+  "generated_lean_records_checked": 0,
+  "limitations": [
+    "This verifier does not certify source-corpus completeness or PDF interpretation.",
+    "No generated instrument structure or Lean reference shards are present."
+  ],
+  "updated_at": "2026-12-11T06:11:49+00:00"
+}
