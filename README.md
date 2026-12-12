@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Lean Yukon Law, Le droit du Yukon en Lean" width="880">
+</p>
+
 # Lean Yukon Law
 
 [![lean](https://github.com/richardsondx/lean-yukon-law/actions/workflows/lean.yml/badge.svg)](https://github.com/richardsondx/lean-yukon-law/actions/workflows/lean.yml)
@@ -27,6 +31,12 @@ See [MODEL.md](MODEL.md) for declared assumptions, [CHARTER.md](CHARTER.md) for 
 Source: Government of Yukon, Legislative Counsel Office / King's Printer, [Yukon Legislation](https://laws.yukon.ca/). The Act title index observed for this run is dated December 11, 2026. The site says consolidated regulations are current to September 30, 2026, with newer regulations listed separately. Each instrument's own cover currency date will be recorded; these dates are not interchangeable.
 
 The site identifies its online consolidations as unofficial and notes they may contain corrections to the printed official versions. This repository is not an official version. Consult the printed enactments for authoritative use.
+
+## Branding
+
+- [assets/flag.svg](assets/flag.svg): the flag of Yukon at its 2:1 proportions (source: Wikimedia Commons, File:Flag of Yukon.svg, public domain)
+- [assets/banner.svg](assets/banner.svg) and [assets/banner.png](assets/banner.png): the social banner, 1280 by 640, the flag over a clean text wordmark
+- [assets/favicon.svg](assets/favicon.svg): the small mark, the flag's geometry
 
 ## Limits
 
